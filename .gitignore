@@ -1,0 +1,19 @@
+# Local and generated files
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+.pio/
+*.hex
+*.bin
+*.elf
+*.log
+# Keep restricted materials outside the repository
+private/
+confidential/
+internal/
+raw-data/

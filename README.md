@@ -38,6 +38,7 @@ ESP32, ADC measurement, DAC stimulus, relay control, current sensing, Python and
 The author's internship project report describes a reduction from 5–10 minutes per board to under 60 seconds. Raw timing logs and independent validation are not included. This is a reported prototype outcome, not a production performance guarantee.
 
 ## Documentation
+- [Hardware overview](hardware/README.md)
 - [Architecture](docs/architecture.md)
 - [Testing methodology](docs/testing-methodology.md)
 - [Validation plan](docs/validation.md)
